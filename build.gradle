@@ -1,0 +1,29 @@
+plugins {
+    id 'application'
+    id 'org.openjfx.javafxplugin' version '0.1.0'
+}
+
+repositories {
+    mavenCentral()
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+javafx {
+    version = '21'
+    modules = [ 'javafx.controls', 'javafx.fxml' ]
+}
+
+// Tambahkan blok dependencies ini
+dependencies {
+    // SQLite JDBC Driver terbaru
+    implementation 'org.xerial:sqlite-jdbc:3.45.2.0'
+}
+
+application {
+    mainClass = 'pbo.PBO'
+}
